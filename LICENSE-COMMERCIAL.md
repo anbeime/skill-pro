@@ -51,4 +51,4 @@
 
 ---
 
-获取正式授权：GitHub Issue（本仓）或 anbeime@qq.com。
+获取正式授权：GitHub Issue（本仓）或 13632833907@qq.com。
